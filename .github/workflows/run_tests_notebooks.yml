@@ -55,7 +55,7 @@ jobs:
                 rm spm.zip
 
         -   name: Test notebooks
-            uses: matlab-actions/run-command@v3.3.0
+            uses: matlab-actions/run-command@v3.4.1
             with:
                 command: |
                     root_dir = getenv('GITHUB_WORKSPACE');
